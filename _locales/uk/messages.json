@@ -1,0 +1,12 @@
+{
+  "appName": { "message": "ImageCollector" },
+  "appDesc": { "message": "Збір зображень та постерів відео на сторінці. Автор: Serhii Shylo." },
+  "optionsTitle": { "message": "Налаштування лімітів" },
+  "minWidthLbl": { "message": "Мінімальна ширина (px):" },
+  "minHeightLbl": { "message": "Мінімальна висота (px):" },
+  "saveBtn": { "message": "Зберегти налаштування" },
+  "savedMsg": { "message": "Збережено!" },
+  "closeBtn": { "message": "Закрити [X]" },
+  "hintMsg": { "message": "💡 <span>Підказка: <kbd>Ctrl+Клік</kbd> по фото — тихе збереження в завантаження</span>" },
+  "notFoundMsg": { "message": "ImageCollector: Не знайдено зображень більших за" }
+}

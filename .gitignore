@@ -1,0 +1,14 @@
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.pws
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Chrome specific
+*.crx
+*.pem

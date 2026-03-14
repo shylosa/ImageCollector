@@ -1,0 +1,12 @@
+{
+  "appName": { "message": "ImageCollector" },
+  "appDesc": { "message": "Collect images and video posters on page. Created by Serhii Shylo." },
+  "optionsTitle": { "message": "Limits Settings" },
+  "minWidthLbl": { "message": "Minimum width (px):" },
+  "minHeightLbl": { "message": "Minimum height (px):" },
+  "saveBtn": { "message": "Save settings" },
+  "savedMsg": { "message": "Saved!" },
+  "closeBtn": { "message": "Close [X]" },
+  "hintMsg": { "message": "💡 <span>Hint: <kbd>Ctrl+Click</kbd> on photo — silent save to downloads</span>" },
+  "notFoundMsg": { "message": "ImageCollector: No images found larger than" }
+}

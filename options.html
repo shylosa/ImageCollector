@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ImageCollector Options</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; padding: 20px; background-color: #f8f9fa; color: #333; width: 300px; }
+    h2 { font-size: 18px; margin-top: 0; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; font-size: 14px; }
+    input[type="number"] { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+    button { width: 100%; padding: 10px; background-color: #0d6efd; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; font-weight: bold; }
+    button:hover { background-color: #0b5ed7; }
+    #status { margin-top: 10px; font-size: 13px; color: #198754; font-weight: bold; text-align: center; height: 15px; }
+  </style>
+</head>
+<body>
+  <h2 data-i18n="optionsTitle"></h2>
+  
+  <div class="form-group">
+    <label for="minWidth" data-i18n="minWidthLbl"></label>
+    <input type="number" id="minWidth" min="0" value="230">
+  </div>
+  
+  <div class="form-group">
+    <label for="minHeight" data-i18n="minHeightLbl"></label>
+    <input type="number" id="minHeight" min="0" value="150">
+  </div>
+
+  <button id="saveBtn" data-i18n="saveBtn"></button>
+  <div id="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>
