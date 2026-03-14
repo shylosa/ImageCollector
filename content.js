@@ -117,7 +117,16 @@
 
     const hint = document.createElement('div');
     hint.className = 'ic-hint';
-    hint.innerHTML = chrome.i18n.getMessage('hintMsg');
+
+    const icon = document.createTextNode('💡 ');
+    const hintText = document.createElement('span');
+    
+
+    const rawMsg = chrome.i18n.getMessage('hintMsg');
+    hintText.innerHTML = rawMsg; 
+
+    hint.appendChild(icon);
+    hint.appendChild(hintText);
 
     const closeBtn = document.createElement('button');
     closeBtn.className = 'ic-close-btn';
